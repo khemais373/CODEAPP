@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Code Appétit — Déploiement OK</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo" aria-hidden="true"></div>
+      <div>
+        <strong>Code Appétit</strong><br />
+        <span class="note">Menus QR — version statique de test</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero card">
+      <h1>🎉 Site en ligne sans 404</h1>
+      <p>Cette version place <code class="code">index.html</code> et <code class="code">style.css</code> dans <strong>/public</strong>, afin que Vercel serve correctement la page d’accueil.</p>
+      <a class="btn" href="#" aria-disabled="true">Formulaire (démo à brancher)</a>
+    </section>
+
+    <section class="card">
+      <h2>Comment a été corrigée l’erreur 404</h2>
+      <ol>
+        <li>Les fichiers statiques ont été déplacés dans <code class="code">public/</code>.</li>
+        <li>Sur Vercel, le <em>Répertoire de sortie</em> doit être <code class="code">public</code>.</li>
+        <li>Aucune <code class="code">commande de build</code> ni <code class="code">vercel.json</code> requis pour ce MVP statique.</li>
+      </ol>
+      <p class="note">Tu pourras brancher le <em>formulaire Code Appétit</em> plus tard en ajoutant une page ou en migrant vers un framework.</p>
+    </section>
+  </main>
+
+  <footer>© 2025 Code Appétit — Test statique Vercel</footer>
+</body>
+</html>
